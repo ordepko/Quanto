@@ -6,7 +6,7 @@
 ![License: GPL-2.0-or-later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
 ![No API key](https://img.shields.io/badge/API%20key-not%20needed-success)
 
-![Quanto menu open in the GNOME top bar](docs/screenshot.png)
+![Quanto menu open in the GNOME top bar](docs/example.png)
 
 Quanto shows the current exchange rate in the top bar. Click it to open a menu with:
 
