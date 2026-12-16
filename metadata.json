@@ -1,0 +1,10 @@
+{
+  "uuid": "quanto@ordepko.github.io",
+  "url": "https://github.com/ordepko/quanto",
+  "name": "Quanto",
+  "description": "Live exchange rates in your GNOME panel.\n\nShows the current rate in the top bar, with a menu holding buy/sell rates, the day's change, a 30-day chart, a currency converter and alerts for highs, lows and big daily moves.\n\nRates come from AwesomeAPI (economia.awesomeapi.com.br). No API key needed.",
+  "version-name": "3.0",
+  "gettext-domain": "quanto",
+  "settings-schema": "org.gnome.shell.extensions.quanto",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"]
+}
